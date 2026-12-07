@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+ .active{
+    @apply px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 bg-linear-to-r from-orange-500 to-orange-600 text-white
+  }
+@layer components{
+    .btn-primary {
+  @apply inline-flex items-center justify-center px-8 py-4 font-semibold text-white cursor-pointer rounded-full transition-all duration-300;
+  background: linear-gradient(135deg, rgb(249, 115, 22), rgb(234, 88, 12));
+}
+  .btn-primary:hover {
+    @apply -translate-y-1;
+  }
+
+  .custom-h3{
+    @apply text-white font-semibold mb-6 flex items-center gap-2
+  }
+  .line{
+    @apply w-8 h-0.5 bg-linear-to-r from-orange-500 to-yellow-500 rounded-full
+  }
+  .section-label {
+  @apply text-sm font-medium text-orange-500 px-4 py-2 bg-orange-500/10 border border-orange-500/30 rounded-full;
+}
+.section-label::before {
+  content: "";
+  @apply size-1.5 bg-orange-500 rounded-full animate-pulse;
+}
+.btn-secondary {
+  @apply inline-flex items-center justify-center px-8 py-4 font-semibold text-white cursor-pointer rounded-full transition-all duration-300 bg-transparent border border-[#333];
+}
+.btn-secondary:hover{
+  @apply text-orange-500 bg-orange-500/10 border-orange-500;
+}
+.card {
+  @apply rounded-3xl bg-[#161616]/80 border border-[#262626] backdrop-blur-[20px];
+}
+.mixed{
+  @apply bg-linear-to-br from-orange-500 to-amber-400 bg-clip-text text-transparent
+}
+.custom-p{
+    @apply mt-4 text-lg leading-relaxed text-neutral-400;
+}
+.showall{
+  @apply  inline-flex items-center px-5 py-2.5 gap-2 bg-linear-to-r from-orange-500 to-orange-600 text-white rounded-xl font-medium transition-all duration-300 hover:-translate-y-0.5
+}
+.property_img{
+  @apply w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out
+}
+.property_avatar{
+  @apply w-12 h-12 rounded-full object-cover ring-2 ring-[#262626] shadow-md
+}
+*::selection{
+  background-color: #F97316;
+}
+.row{
+  @apply flex flex-wrap
+}
+  .dark-input{
+      @apply w-full px-5 py-4 rounded-xl text-white transition-all duration-300 outline-none;
+    background: #161616;
+    border: 1px solid #262626;
+  }
+  .button-blog{
+    @apply px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 bg-[#161616] text-neutral-400 border border-[#262626] hover:border-orange-500/30
+  }
+  .button-blog-active{
+    @apply px-4 py-2 rounded-xl text-sm font-medium transition-all duration-300 bg-gradient-to-r from-orange-500 to-orange-600 text-white
+  }
+
+}
